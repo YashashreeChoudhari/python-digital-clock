@@ -17,7 +17,7 @@ A simple Digital Clock application built using **Python** and **Tkinter**. The c
 ## Installation
 Clone the repository:
 ```bash
-git clone https://github.com/yashashreechoudhari/python-digital-clock.git
+git clone https://github.com/YashashreeChoudhari/python-digital-clock.git
 ```
 
 Go to the project directory:
