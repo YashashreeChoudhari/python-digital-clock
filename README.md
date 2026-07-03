@@ -8,6 +8,7 @@ A simple Digital Clock application built using **Python** and **Tkinter**. The c
 - Simple GUI using Tkinter
 - Lightweight and beginner-friendly
 - No external dependencies
+- Date display
 
 ## Technologies Used
 - Python 3
@@ -41,7 +42,6 @@ python-digital-clock/
 ```
 
 ## Future Improvements
-- Date display
 - 12-hour / 24-hour switch
 - Alarm feature
 - Stopwatch
