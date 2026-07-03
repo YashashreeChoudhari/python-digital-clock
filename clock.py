@@ -1,21 +1,38 @@
-from tkinter import Tk
-from tkinter import Label
+from tkinter import Tk, Label
 import time
 
-root= Tk()
-root.title("Clock")
 
-def present_time():
-    display_time = time.strftime("%H:%M:%S %p")
-    digi_clock.config(text=display_time)
-    digi_clock.after(200,present_time)
+def update_time():
+    current_time = time.strftime("%I:%M:%S %p")
+    current_date = time.strftime("%A, %d %B %Y")
 
-    
+    time_label.config(text=current_time)
+    date_label.config(text=current_date)
 
-digi_clock = Label(root,font=("style",100),bg="black",fg="white")
-digi_clock.pack()
+    root.after(200, update_time)
 
-present_time()
+
+root = Tk()
+root.title("Digital Clock")
+root.configure(bg="black")
+
+time_label = Label(
+    root,
+    font=("Arial", 70, "bold"),
+    fg="white",
+    bg="black"
+)
+time_label.pack(pady=(20, 0))
+
+date_label = Label(
+    root,
+    font=("Arial", 20),
+    fg="lightgray",
+    bg="black"
+)
+date_label.pack(pady=(0, 20))
+
+update_time()
 
 root.mainloop()
 
